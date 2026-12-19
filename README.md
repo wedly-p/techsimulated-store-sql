@@ -1,8 +1,10 @@
-#TechSimulated Store – SQL Inventory Management System
+TechSimulated Store – SQL Inventory Management System
 1. Project Overview
+
 TechSimulated Store is a simulated retail business specializing in computer and laptop accessories. This project implements a relational database using MySQL to manage product information, monitor inventory levels, organize product categories, and generate basic business statistics.
 The project demonstrates fundamental SQL database management capabilities, including database creation, table design, data insertion, data retrieval, sorting, filtering, and aggregate analysis.
 2. Project Objectives
+
 The primary objectives are to:
 * Design and implement a structured product inventory database.
 * Store and manage product information using SQL.
@@ -11,25 +13,28 @@ The primary objectives are to:
 * Generate business statistics to support inventory and pricing decisions.
 * Apply SQL fundamentals to a practical business scenario.
 3. Technologies Used
+
 * Database Management System: MySQL
 * Query Language: SQL
 * Development Environment: MySQL Workbench
 * Version Control: Git and GitHub
 4. Database Design
+
 Database Name: techsimulated_store
 Table Name: Products
 The database contains a single table with seven columns.
-Column	Data Type	Description
-ProductID	INT	Unique product identifier and primary key
-ProductName	VARCHAR(100)	Product name
-Brand	VARCHAR(50)	Product manufacturer
-Category	VARCHAR(50)	Product classification
-Price	DECIMAL(10,2)	Product selling price
-StockQuantity	INT	Available inventory quantity
-WarrantyMonths	INT	Product warranty duration
+    Column	   Data Type	Description
+    ProductID	INT	        Unique product identifier and primary key
+    ProductName	VARCHAR(100)	Product name
+        Brand	VARCHAR(50)	 Product manufacturer
+    Category	VARCHAR(50)	 Product classification
+    Price	   DECIMAL(10,2) Product selling price
+    StockQuantity	INT	     Available inventory quantity
+    WarrantyMonths	INT	     Product warranty duration
 Database Structure
 The Products table stores all product information. The ProductID column serves as the primary key to ensure that every product has a unique identifier.
 5. Sample Inventory
+
 The database contains 15 products from different computer accessory categories.
 Product	Brand	Price (USD)	Stock
 Wireless Mouse	Logitech	25.00	20
@@ -49,6 +54,7 @@ Laptop Backpack	Lenovo	50.00	13
 Power Bank	Anker	70.00	9
 Note: All products, prices, and inventory quantities are simulated for educational purposes.
 6. SQL Implementation
+
 The project covers the following SQL operations:
 Database and Table Creation
 * CREATE DATABASE
@@ -73,6 +79,7 @@ Data Grouping
 * GROUP BY
 * Sorting grouped results using ORDER BY
 7. Business Statistics and Analysis
+
 The database supports several basic business metrics.
 Metric	Expected Result
 Total Products	15
@@ -90,6 +97,7 @@ The SQL queries provide useful information for basic inventory management and bu
 * Inventory valuation: Total inventory value estimates the potential retail value of available products.
 * Brand analysis: Grouping products by brand helps evaluate the distribution of products across manufacturers.
 8. Project Structure
+
 techsimulated-store-sql/
 │
 ├── README.md
@@ -102,6 +110,7 @@ techsimulated-store-sql/
     ├── price_sorting.png
     └── business_statistics.png
 9. Screenshots and Execution Results
+
 The following screenshots demonstrate the successful implementation and execution of the SQL queries in MySQL Workbench.
 
 9.1 Database Creation
@@ -116,6 +125,7 @@ The following screenshots demonstrate the successful implementation and executio
 
 9.6 Brand Analysis
 10. Learning Outcomes
+
 Through this project, I developed practical experience in:
 * Creating and managing MySQL databases.
 * Designing structured database tables.
@@ -125,6 +135,7 @@ Through this project, I developed practical experience in:
 * Applying aggregate functions to generate business statistics.
 * Using SQL to extract information for business decision-making.
 11. Future Improvements
+
 Potential extensions include:
 * Introducing customer and supplier management.
 * Developing a sales and order management system.
@@ -134,6 +145,7 @@ Potential extensions include:
 * Integrating Python for data analysis and automation.
 * Developing an interactive Power BI inventory dashboard.
 12. Conclusion
+
 TechSimulated Store demonstrates how SQL can be applied to a practical retail inventory management scenario. By combining structured data storage, query operations, and statistical analysis, the project illustrates how database systems can support operational management and business decision-making.
 This project represents an initial step toward developing more advanced database management, data analytics, and business intelligence solutions.
  
