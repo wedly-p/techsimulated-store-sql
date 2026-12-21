@@ -142,7 +142,7 @@ https://github.com/wedly-p/techsimulated-store-sql/edit/main/Screenshot%20(56).p
 https://github.com/wedly-p/techsimulated-store-sql/edit/main/Screenshot%20(61).png
 
 9.5 Brand Analysis
-
+https://github.com/wedly-p/techsimulated-store-sql/edit/main/Screenshot%20(68).png
 
 10. Learning Outcomes
 
