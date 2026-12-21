@@ -126,22 +126,20 @@ techsimulated-store-sql/
 
 The following screenshots demonstrate the successful implementation and execution of the SQL queries in MySQL Workbench.
 
-9.1 Database Creation
+9.1 Database Creation & Products Table Structure
 https://github.com/wedly-p/techsimulated-store-sql/edit/main/Screenshot%20(41).png
 
-9.2 Products Table Structure
+9.2 Inventory Records
 https://github.com/wedly-p/techsimulated-store-sql/edit/main/Screenshot%20(46).png
 
-9.3 Inventory Records
+
+9.3 Product Price Sorting
 
 
-9.4 Product Price Sorting
+9.4 Business Statistics
 
 
-9.5 Business Statistics
-
-
-9.6 Brand Analysis
+9.5 Brand Analysis
 
 
 10. Learning Outcomes
