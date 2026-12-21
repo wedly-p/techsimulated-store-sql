@@ -125,15 +125,21 @@ The following screenshots demonstrate the successful implementation and executio
 
 9.1 Database Creation
 https://github.com/wedly-p/techsimulated-store-sql/edit/main/Screenshot%20(41).png
+
 9.2 Products Table Structure
+https://github.com/wedly-p/techsimulated-store-sql/edit/main/Screenshot%20(46).png
 
 9.3 Inventory Records
 
+
 9.4 Product Price Sorting
+
 
 9.5 Business Statistics
 
+
 9.6 Brand Analysis
+
 
 10. Learning Outcomes
 
