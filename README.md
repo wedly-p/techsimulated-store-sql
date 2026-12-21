@@ -130,19 +130,17 @@ The following screenshots demonstrate the successful implementation and executio
 ![Database Creation](database_creation.png)
 
 9.2 Inventory Records
-![Database Creation](inventory_records.png)
+![Inventory_Records](inventory_records.png)
 
 
 9.3 Product Price Sorting
-https://github.com/wedly-p/techsimulated-store-sql/edit/main/Screenshot%20(52).png
-|
-https://github.com/wedly-p/techsimulated-store-sql/edit/main/Screenshot%20(56).png
+![Price_Sorting_Asc](proce_sorting_asc.png) ![Price_Sorting_Dsc](proce_sorting_dsc.png)
 
 9.4 Business Statistics
-https://github.com/wedly-p/techsimulated-store-sql/edit/main/Screenshot%20(61).png
+![Business_Statistics](business_statistics.png)
 
 9.5 Brand Analysis
-https://github.com/wedly-p/techsimulated-store-sql/edit/main/brand_analysis.png
+![Brand_Analysis](brand_analysis.png)
 
 10. Learning Outcomes
 
