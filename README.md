@@ -139,7 +139,7 @@ https://github.com/wedly-p/techsimulated-store-sql/edit/main/Screenshot%20(52).p
 https://github.com/wedly-p/techsimulated-store-sql/edit/main/Screenshot%20(56).png
 
 9.4 Business Statistics
-
+https://github.com/wedly-p/techsimulated-store-sql/edit/main/Screenshot%20(61).png
 
 9.5 Brand Analysis
 
