@@ -1,4 +1,5 @@
 TechSimulated Store – SQL Inventory Management System
+
 1. Project Overview
 
 TechSimulated Store is a simulated retail business specializing in computer and laptop accessories. This project implements a relational database using MySQL to manage product information, monitor inventory levels, organize product categories, and generate basic business statistics.
@@ -41,22 +42,23 @@ The Products table stores all product information. The ProductID column serves a
 5. Sample Inventory
 
 The database contains 15 products from different computer accessory categories.
-Product	Brand	Price (USD)	Stock
-Wireless Mouse	Logitech	25.00	20
-Mechanical Keyboard	Redragon	65.00	12
-USB-C Hub	Anker	45.00	15
-Laptop Stand	UGREEN	35.00	18
-Wireless Headphones	JBL	85.00	10
-Webcam	Logitech	55.00	14
-External SSD 1TB	Samsung	120.00	8
-USB Flash Drive 128GB	SanDisk	18.00	30
-Laptop Cooling Pad	Havit	32.00	16
-Bluetooth Speaker	JBL	60.00	11
-HDMI Cable	UGREEN	12.00	40
-Wireless Keyboard	Logitech	40.00	17
-Gaming Mouse Pad	Redragon	15.00	25
-Laptop Backpack	Lenovo	50.00	13
-Power Bank	Anker	70.00	9
+Product	                        Brand	                   Price (USD)	        Stock
+Wireless Mouse	                Logitech	                25.00	            20
+Mechanical Keyboard	            Redragon	                65.00	            12
+USB-C Hub	                    Anker	                    45.00	            15
+Laptop Stand	                UGREEN	                    35.00	            18
+Wireless Headphones	            JBL	                        85.00	            10
+Webcam	                        Logitech	                55.00	            14
+External SSD 1TB	            Samsung	                    120.00	            8
+USB Flash Drive 128GB	        SanDisk	                    18.00	            30
+Laptop Cooling Pad	            Havit	                    32.00	            16
+Bluetooth Speaker	            JBL	                        60.00	            11
+HDMI Cable	                    UGREEN	                    12.00	            40
+Wireless Keyboard	            Logitech	                40.00	            17
+Gaming Mouse Pad	            Redragon	                15.00	            25
+Laptop Backpack	                Lenovo	                    50.00	            13
+Power Bank	                    Anker	                    70.00	            9
+
 Note: All products, prices, and inventory quantities are simulated for educational purposes.
 
 6. SQL Implementation
@@ -95,6 +97,7 @@ Average Product Price	        $48.47
 Highest Product Price	        $120.00
 Lowest Product Price	        $12.00
 Total Inventory Retail Value	$9,692.00
+
 The total inventory retail value represents the potential selling value of all available units, assuming every unit sells at its listed price.
 
 Business Insights
