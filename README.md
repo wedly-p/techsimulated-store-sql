@@ -130,7 +130,7 @@ The following screenshots demonstrate the successful implementation and executio
 ![Database Creation](database_creation.png)
 
 9.2 Inventory Records
-https://github.com/wedly-p/techsimulated-store-sql/edit/main/Screenshot%20(46).png
+![Database Creation](inventory_records.png)
 
 
 9.3 Product Price Sorting
