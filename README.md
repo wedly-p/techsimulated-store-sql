@@ -134,7 +134,7 @@ The following screenshots demonstrate the successful implementation and executio
 
 
 9.3 Product Price Sorting
-![Price_Sorting_Asc](price_sorting_asc.png) ![Price_Sorting_Dsc](proce_sorting_dsc.png)
+![Price_Sorting_Asc](price_sorting_asc.png) ![Price_Sorting_Dsc](price_sorting_dsc.png)
 
 9.4 Business Statistics
 ![Business_Statistics](business_statistics.png)
