@@ -134,6 +134,7 @@ https://github.com/wedly-p/techsimulated-store-sql/edit/main/Screenshot%20(46).p
 
 
 9.3 Product Price Sorting
+https://github.com/wedly-p/techsimulated-store-sql/edit/main/Screenshot%20(52).png
 
 
 9.4 Business Statistics
